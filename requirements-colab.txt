@@ -1,0 +1,8 @@
+# Stage 4 (deep learning) GPU dependencies — used in Google Colab only.
+# Kept separate from pyproject.toml so Stages 0–3 stay light (numpy + matplotlib).
+# Colab usually ships a recent torch already; listing them here pins/extends the
+# GPU stack and documents exactly what Stage 4 needs. Versions left open for
+# Colab compatibility.
+torch
+torchvision
+tqdm

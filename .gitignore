@@ -1,0 +1,25 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python bytecode & build artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+
+# Datasets & training artifacts — regenerate or re-download, don't commit
+data/
+checkpoints/
+
+# OS / editor cruft
+.DS_Store
+
+# Local Claude Code settings (machine-specific permissions)
+.claude/settings.local.json
